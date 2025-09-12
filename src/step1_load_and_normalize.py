@@ -32,7 +32,7 @@ if os.path.exists(f"{RAW}/apis.json"):
     df_api.to_parquet(f"{WORK}/apis_raw_clean.parquet", index=False)
     print("APIs loaded:", len(df_api))
 else:
-    print("⚠️ apis.json file data_raw folder me nahi mila")
+    print("apis.json file not found in data_raw folder")
 
 # ---- Mashups ----
 mashups = []
@@ -53,4 +53,4 @@ if os.path.exists(f"{RAW}/mashups.json"):
     df_mash.to_parquet(f"{WORK}/mashups_raw_clean.parquet", index=False)
     print("Mashups loaded:", len(df_mash))
 else:
-    print("⚠️ mashups.json file data_raw folder me nahi mila")
+    print("mashups.json not found in  data_raw folder")
