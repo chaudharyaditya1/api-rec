@@ -8,7 +8,7 @@ def normalize_text(s):
     if not isinstance(s, str):
         return None
     s = s.strip().lower()
-    s = re.sub(r'/+$','', s)       # trailing slash hatao
+    s = re.sub(r'/+$','', s)       # remove trailing slash
     s = re.sub(r'\s+',' ', s)      # multiple spaces -> single space
     return s
 
